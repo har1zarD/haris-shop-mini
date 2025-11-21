@@ -1,0 +1,14 @@
+{
+  "name": "AI Product Quiz",
+  "description": "Personalizovani AI quiz za pronalaženje savršenih proizvoda",
+  "permissions": [],
+  "scopes": [
+    "product_list:write"
+  ],
+  "privacy_policy_url": "https://example.com/privacy",
+  "terms_url": "https://example.com/terms",
+  "trusted_domains": [
+    "api.openai.com",
+    "your-store.myshopify.com"
+  ]
+}
